@@ -8,7 +8,7 @@
 - 🌱 **Founder side** — jewellery, chai outlets and a marketing-knowledge brand
 
 ### Featured project
-- **[Portfolio](https://github.com/sonu9633/portfolio)** — my work, results and services · [Live site](https://sonu9633.github.io/portfolio/)
+- **[Portfolio](https://github.com/shashankkesarwani/portfolio)** — my work, results and services · [Live site](https://shashankkesarwani.github.io/portfolio/)
 
 ### Currently building (private repos)
 - **NutriDash** — personal nutrition & fitness dashboard (Next.js, Vercel, Health Connect sync)
@@ -17,5 +17,5 @@
 - **Landing pages** — conversion-focused campaign pages for agency clients (Next.js, Tailwind)
 
 ### Connect
-- 🌐 [Portfolio](https://sonu9633.github.io/portfolio/)
+- 🌐 [Portfolio](https://shashankkesarwani.github.io/portfolio/)
 - 📸 Instagram: @frameworksocial.in — marketing systems, tools & insights
