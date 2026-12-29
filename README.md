@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shashank Kesarwani 👋
 
-<!--
-**sonu9633/sonu9633** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Performance Marketing Specialist based in Mumbai** — 4+ years running Meta & Google Ads for D2C brands and agencies, and building the tools I wish existed for the job.
 
-Here are some ideas to get you started:
+### What I do
+- 📈 **Performance marketing** — Meta Ads, Google Ads, lead generation, D2C growth, tracking (CAPI, GTM, GA4)
+- 🛠️ **Builder** — landing pages, dashboards and automation for marketing and everyday life, mostly with AI-assisted development
+- 🌱 **Founder side** — jewellery, chai outlets and a marketing-knowledge brand
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+- **[Portfolio](https://github.com/sonu9633/portfolio)** — my work, results and services · [Live site](https://sonu9633.github.io/portfolio/)
+
+### Currently building (private repos)
+- **NutriDash** — personal nutrition & fitness dashboard (Next.js, Vercel, Health Connect sync)
+- **Paisa** — personal expense tracker with an offline Android app (Next.js, Supabase)
+- **PeakCut** — turns long videos & live streams into captioned vertical clips (Python, AI)
+- **Landing pages** — conversion-focused campaign pages for agency clients (Next.js, Tailwind)
+
+### Connect
+- 🌐 [Portfolio](https://sonu9633.github.io/portfolio/)
+- 📸 Instagram: @frameworksocial.in — marketing systems, tools & insights
